@@ -13,7 +13,7 @@ You need to get id's from discord like [that](https://github.com/Just-Some-Bots/
 * voiceChannelId : same but on the voice channel you want to use to dynamically create voice channel
 * prefix : read the config file
 * commanderRole : this will be the name of the role on your server to execute admin commands
-* blacklist : 
+* blacklist : [here](https://github.com/Virus57000/GoupilBot/wiki/Setting-up-the-bot#blacklist)
 
 # Permissions
 The bot need some permissions to work
