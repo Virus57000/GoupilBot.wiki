@@ -13,6 +13,7 @@ You need to get id's from discord like [that](https://github.com/Just-Some-Bots/
 * voiceChannelId : same but on the voice channel you want to use to dynamically create voice channel
 * prefix : read the config file
 * commanderRole : this will be the name of the role on your server to execute admin commands
+* blacklist : 
 
 # Permissions
 The bot need some permissions to work
@@ -24,9 +25,12 @@ The bot need some permissions to work
 * Speak
 * Move members
 
+# Blacklist
+You can blacklist some words or sentences, to do that just switch blacklist to true in the conf file and fill the blacklist.txt file with blacklisted words or sentences. One word/sentence per line. The first line is ignored
+
 # Launch the bot
 ## Prerequisite
-You need java(7,8) installed
+You need java(7 or 8) installed
 ## On Windows
 Just execute GoupilBoat.bat file in the bin folder
 ## On MacOs
