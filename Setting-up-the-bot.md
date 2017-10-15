@@ -39,4 +39,4 @@ Double click on the GoupilBoat file
 In a terminal navigate to the bin folder and execute this command `sudo chmod +x GoupilBoat` you'll need your password don't worry and after for executing the file you need to type `./GoupilBoat`
 
 # Support
-You can contact me on discord **Le_Goupil**#8741
+You can contact me on discord **Goupil**#8741
